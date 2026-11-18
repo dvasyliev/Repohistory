@@ -22,7 +22,7 @@
       "migrations_dir": "drizzle",
     },
   ],
-  "workers_dev": true,
+  "workers_dev": false,
   "routes": [
     {
       "pattern": "repohistory.dvasyliev.com",
