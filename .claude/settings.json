@@ -71,7 +71,6 @@
   },
   "enabledPlugins": {
     "frontend-harness@frontend-harness": true,
-    "superpowers@claude-plugins-official": true,
     "cloudflare@cloudflare": true
   }
 }
