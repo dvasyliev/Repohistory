@@ -11,6 +11,9 @@ function stubEdgeCache() {
       store.set(request.url, response);
       return Promise.resolve();
     }),
+    delete: vi.fn((request: Request) =>
+      Promise.resolve(store.delete(request.url)),
+    ),
   };
   vi.stubGlobal("caches", { default: edge });
   return edge;
@@ -66,6 +69,25 @@ describe("dailyCache", () => {
     const cached = dailyCache("test", () => Promise.resolve(7));
 
     expect(await cached()).toBe(7);
+  });
+
+  it("asks again after forget", async () => {
+    stubEdgeCache();
+    const fn = vi.fn((owner: string) => Promise.resolve(owner));
+    const cached = dailyCache("test", fn);
+
+    await cached("a");
+    await cached("b");
+    await cached.forget("a");
+    await cached("a");
+    await cached("b");
+    expect(fn).toHaveBeenCalledTimes(3);
+  });
+
+  it("forgets nothing without an edge cache", async () => {
+    await expect(
+      dailyCache("test", () => Promise.resolve(1)).forget(),
+    ).resolves.toBeUndefined();
   });
 
   it("calls through without an edge cache", async () => {

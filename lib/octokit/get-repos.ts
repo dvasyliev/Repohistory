@@ -44,3 +44,5 @@ const fetchRepos = dailyCache("github-repos", async () => {
 });
 
 export const getRepos = cache(() => fetchRepos());
+
+export const forgetRepos = () => fetchRepos.forget();

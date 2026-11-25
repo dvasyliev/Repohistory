@@ -37,18 +37,26 @@ async function writeCache(cache: Cache, key: Request, value: unknown) {
   }
 }
 
+function cacheKey(name: string, args: KeyArg[]): Request {
+  const path = [name, cacheDay(), ...args]
+    .map((part) => encodeURIComponent(String(part)))
+    .join("/");
+  return new Request(`${CACHE_ORIGIN}/__daily-cache/${path}`);
+}
+
+type DailyCached<Args extends KeyArg[], Result> = ((
+  ...args: Args
+) => Promise<Result>) & { forget: (...args: Args) => Promise<void> };
+
 export function dailyCache<Args extends KeyArg[], Result>(
   name: string,
   fn: (...args: Args) => Promise<Result>,
-): (...args: Args) => Promise<Result> {
-  return async (...args: Args) => {
+): DailyCached<Args, Result> {
+  const cached = async (...args: Args) => {
     const cache = edgeCache();
     if (!cache) return fn(...args);
 
-    const path = [name, cacheDay(), ...args]
-      .map((part) => encodeURIComponent(String(part)))
-      .join("/");
-    const key = new Request(`${CACHE_ORIGIN}/__daily-cache/${path}`);
+    const key = cacheKey(name, args);
     const hit = await readCache<Result>(cache, key);
     if (hit !== null) return hit;
 
@@ -56,4 +64,16 @@ export function dailyCache<Args extends KeyArg[], Result>(
     await writeCache(cache, key, value);
     return value;
   };
+
+  const forget = async (...args: Args) => {
+    const cache = edgeCache();
+    if (!cache) return;
+    try {
+      await cache.delete(cacheKey(name, args));
+    } catch (error) {
+      console.error("edge cache delete error", name, error);
+    }
+  };
+
+  return Object.assign(cached, { forget });
 }

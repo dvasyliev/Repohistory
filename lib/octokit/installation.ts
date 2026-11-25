@@ -20,6 +20,8 @@ const listInstallations = dailyCache(
   },
 );
 
+export const forgetInstallations = () => listInstallations.forget();
+
 export const getInstallationId = cache(
   async (owner: string): Promise<number> => {
     const installations = await listInstallations();

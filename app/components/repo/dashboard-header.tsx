@@ -62,6 +62,7 @@ export function DashboardHeader() {
         {appSlug && (
           <Link
             href={`https://github.com/apps/${appSlug}/installations/new`}
+            target="_blank"
             rel="noopener noreferrer"
           >
             <Button variant="secondary">
