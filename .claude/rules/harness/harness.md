@@ -2,7 +2,7 @@
 
 # Harness
 
-Harness modules: core, tsc, prettier, feature-workflow, context-size, eslint, knip, dupes, tailwind, vitest, playwright, commitlint, pre-commit, sync-deps, react-practices, context7, libraries, page-speed. Specs and plans are written in English.
+Harness modules: core, tsc, prettier, feature-workflow, context-size, eslint, knip, dupes, tailwind, vitest, playwright, commitlint, pre-commit, sync-deps, ci, react-practices, context7, libraries, page-speed. Specs and plans are written in English.
 
 ## Commands
 
