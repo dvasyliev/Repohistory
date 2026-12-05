@@ -43,10 +43,11 @@ next-env.d.ts
 
 certificates
 
-# Added by the frontend-harness plugin
+# Added by the codebase-harness plugin
 /test-results/
 /playwright-report/
 /.playwright-cli/
+/.claude/worktrees/
 
 # CSV exports of traffic history (owner data, never committed)
 /imports/

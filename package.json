@@ -7,14 +7,12 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint --max-warnings 0",
-    "typecheck": "next typegen && tsc -b",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "format:file": "prettier --write",
     "check": ".claude/hooks/check-all.sh --force",
     "lint:file": "eslint --max-warnings 0 --no-warn-ignored",
     "knip": "knip --no-progress --reporter compact",
-    "dupes": "jscpd app lib --threshold 0 --reporters console",
     "test": "vitest run --passWithNoTests",
     "verify": ".githooks/verify.sh",
     "prepare": "git config core.hooksPath .githooks",
@@ -23,7 +21,10 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate:local": "wrangler d1 migrations apply repohistory --local",
     "db:migrate:remote": "wrangler d1 migrations apply repohistory --remote",
-    "secrets:push": "node scripts/push-secrets.mjs"
+    "secrets:push": "node scripts/push-secrets.mjs",
+    "typecheck": "rm -f .next*/dev/types/validator.ts && next typegen && tsc -b",
+    "dupes": "jscpd app lib --threshold 0 --reporters console --format \"javascript,typescript,jsx,tsx,python\"",
+    "test:changed": "vitest run --changed --passWithNoTests"
   },
   "dependencies": {
     "@next/env": "^15.3.5",

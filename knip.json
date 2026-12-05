@@ -9,12 +9,16 @@
     "lint-staged",
     "@secretlint/secretlint-rule-preset-recommend",
     "@size-limit/file",
-    "server-only"
+    "server-only",
+    "@eloqnt/cli",
+    "@eloqnt/format-i18next-json",
+    "eslint-plugin-i18next"
   ],
   "ignore": [
     ".claude/**",
     ".open-next/**",
-    ".wrangler/**"
+    ".wrangler/**",
+    ".eloqnt/**"
   ],
   "ignoreIssues": {
     "app/components/ui/**": [
