@@ -1,0 +1,82 @@
+{
+  "status": 200,
+  "headers": {},
+  "body": [
+    {
+      "total": 290,
+      "weeks": [
+        {
+          "w": 1795305600,
+          "a": 89515,
+          "d": 35508,
+          "c": 42
+        },
+        {
+          "w": 1795910400,
+          "a": 77873,
+          "d": 43621,
+          "c": 248
+        }
+      ],
+      "author": {
+        "login": "claude",
+        "id": 81847,
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/claude",
+        "html_url": "https://github.com/claude",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    {
+      "total": 323,
+      "weeks": [
+        {
+          "w": 1795305600,
+          "a": 89761,
+          "d": 35613,
+          "c": 63
+        },
+        {
+          "w": 1795910400,
+          "a": 78290,
+          "d": 43681,
+          "c": 260
+        }
+      ],
+      "author": {
+        "login": "dvasyliev",
+        "id": 24624324,
+        "node_id": "MDQ6VXNlcjI0NjI0MzI0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/24624324?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/dvasyliev",
+        "html_url": "https://github.com/dvasyliev",
+        "followers_url": "https://api.github.com/users/dvasyliev/followers",
+        "following_url": "https://api.github.com/users/dvasyliev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvasyliev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/dvasyliev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvasyliev/subscriptions",
+        "organizations_url": "https://api.github.com/users/dvasyliev/orgs",
+        "repos_url": "https://api.github.com/users/dvasyliev/repos",
+        "events_url": "https://api.github.com/users/dvasyliev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/dvasyliev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    }
+  ]
+}

@@ -15,6 +15,8 @@
     "knip": "knip --no-progress --reporter compact",
     "test": "vitest run --passWithNoTests",
     "verify": ".githooks/verify.sh",
+    "e2e:record": "GITHUB_E2E_RECORD=1 playwright test",
+    "e2e:record:all": "rm -rf tests/fake-github/recordings && npm run e2e:record",
     "prepare": "git config core.hooksPath .githooks",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",

@@ -14,12 +14,16 @@ const RETRY_ONCE = (
   retryCount: number,
 ) => retryCount === 0;
 
+// Set only by the end-to-end tests, which point the App at a fake GitHub.
+const baseUrl = process.env.APP_GITHUB_API_URL;
+
 export function createApp({ throttle }: { throttle: boolean }): App {
   return new App({
     appId: process.env.APP_ID!,
     // Env files keep the PEM key on one line with escaped newlines.
     privateKey: process.env.APP_PRIVATE_KEY!.replace(/\\n/g, "\n"),
     Octokit: Octokit.defaults({
+      ...(baseUrl && { baseUrl }),
       request: { fetch: throttle ? cronFetch : timedFetch },
       retry: { enabled: false },
       throttle: throttle

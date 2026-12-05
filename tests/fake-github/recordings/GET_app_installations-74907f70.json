@@ -1,0 +1,52 @@
+{
+  "status": 200,
+  "headers": {},
+  "body": [
+    {
+      "id": 183097131,
+      "client_id": "Iv23liSfkAzaWfMVY3FJ",
+      "account": {
+        "login": "dvasyliev",
+        "id": 24624324,
+        "node_id": "MDQ6VXNlcjI0NjI0MzI0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/24624324?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/dvasyliev",
+        "html_url": "https://github.com/dvasyliev",
+        "followers_url": "https://api.github.com/users/dvasyliev/followers",
+        "following_url": "https://api.github.com/users/dvasyliev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvasyliev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/dvasyliev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvasyliev/subscriptions",
+        "organizations_url": "https://api.github.com/users/dvasyliev/orgs",
+        "repos_url": "https://api.github.com/users/dvasyliev/repos",
+        "events_url": "https://api.github.com/users/dvasyliev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/dvasyliev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repository_selection": "selected",
+      "access_tokens_url": "https://api.github.com/app/installations/183097131/access_tokens",
+      "repositories_url": "https://api.github.com/installation/repositories",
+      "html_url": "https://github.com/settings/installations/183097131",
+      "app_id": 5807498,
+      "app_slug": "dvasyliev-repohistory",
+      "target_id": 24624324,
+      "target_type": "User",
+      "permissions": {
+        "contents": "read",
+        "metadata": "read",
+        "administration": "read"
+      },
+      "events": [],
+      "created_at": "2026-11-17T21:50:20.000Z",
+      "updated_at": "2026-12-01T12:58:47.000Z",
+      "single_file_name": null,
+      "has_multiple_single_files": false,
+      "single_file_paths": [],
+      "suspended_by": null,
+      "suspended_at": null
+    }
+  ]
+}

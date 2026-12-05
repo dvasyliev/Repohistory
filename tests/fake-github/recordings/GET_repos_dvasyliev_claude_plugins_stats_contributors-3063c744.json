@@ -1,0 +1,254 @@
+{
+  "status": 200,
+  "headers": {},
+  "body": [
+    {
+      "total": 1,
+      "weeks": [
+        {
+          "w": 1792886400,
+          "a": 0,
+          "d": 0,
+          "c": 0
+        },
+        {
+          "w": 1793491200,
+          "a": 7,
+          "d": 7,
+          "c": 1
+        },
+        {
+          "w": 1794096000,
+          "a": 0,
+          "d": 0,
+          "c": 0
+        },
+        {
+          "w": 1794700800,
+          "a": 0,
+          "d": 0,
+          "c": 0
+        },
+        {
+          "w": 1795305600,
+          "a": 0,
+          "d": 0,
+          "c": 0
+        },
+        {
+          "w": 1795910400,
+          "a": 0,
+          "d": 0,
+          "c": 0
+        }
+      ],
+      "author": {
+        "login": "dependabot[bot]",
+        "id": 49699333,
+        "node_id": "MDM6Qm90NDk2OTkzMzM=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+        "html_url": "https://github.com/apps/dependabot",
+        "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    {
+      "total": 5,
+      "weeks": [
+        {
+          "w": 1792886400,
+          "a": 0,
+          "d": 0,
+          "c": 0
+        },
+        {
+          "w": 1793491200,
+          "a": 31,
+          "d": 56,
+          "c": 5
+        },
+        {
+          "w": 1794096000,
+          "a": 0,
+          "d": 0,
+          "c": 0
+        },
+        {
+          "w": 1794700800,
+          "a": 0,
+          "d": 0,
+          "c": 0
+        },
+        {
+          "w": 1795305600,
+          "a": 0,
+          "d": 0,
+          "c": 0
+        },
+        {
+          "w": 1795910400,
+          "a": 0,
+          "d": 0,
+          "c": 0
+        }
+      ],
+      "author": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    {
+      "total": 267,
+      "weeks": [
+        {
+          "w": 1792886400,
+          "a": 6065,
+          "d": 5271,
+          "c": 45
+        },
+        {
+          "w": 1793491200,
+          "a": 2489,
+          "d": 362,
+          "c": 51
+        },
+        {
+          "w": 1794096000,
+          "a": 112,
+          "d": 6,
+          "c": 4
+        },
+        {
+          "w": 1794700800,
+          "a": 35,
+          "d": 4,
+          "c": 3
+        },
+        {
+          "w": 1795305600,
+          "a": 14031,
+          "d": 9976,
+          "c": 105
+        },
+        {
+          "w": 1795910400,
+          "a": 8809,
+          "d": 3482,
+          "c": 59
+        }
+      ],
+      "author": {
+        "login": "claude",
+        "id": 81847,
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/claude",
+        "html_url": "https://github.com/claude",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    {
+      "total": 350,
+      "weeks": [
+        {
+          "w": 1792886400,
+          "a": 20518,
+          "d": 18561,
+          "c": 59
+        },
+        {
+          "w": 1793491200,
+          "a": 2765,
+          "d": 426,
+          "c": 83
+        },
+        {
+          "w": 1794096000,
+          "a": 134,
+          "d": 9,
+          "c": 7
+        },
+        {
+          "w": 1794700800,
+          "a": 52,
+          "d": 7,
+          "c": 6
+        },
+        {
+          "w": 1795305600,
+          "a": 14152,
+          "d": 9984,
+          "c": 113
+        },
+        {
+          "w": 1795910400,
+          "a": 9031,
+          "d": 3505,
+          "c": 82
+        }
+      ],
+      "author": {
+        "login": "dvasyliev",
+        "id": 24624324,
+        "node_id": "MDQ6VXNlcjI0NjI0MzI0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/24624324?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/dvasyliev",
+        "html_url": "https://github.com/dvasyliev",
+        "followers_url": "https://api.github.com/users/dvasyliev/followers",
+        "following_url": "https://api.github.com/users/dvasyliev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvasyliev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/dvasyliev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvasyliev/subscriptions",
+        "organizations_url": "https://api.github.com/users/dvasyliev/orgs",
+        "repos_url": "https://api.github.com/users/dvasyliev/repos",
+        "events_url": "https://api.github.com/users/dvasyliev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/dvasyliev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    }
+  ]
+}

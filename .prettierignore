@@ -11,3 +11,4 @@
 !/*.ts
 !/*.mts
 !/*.mjs
+/tests/fake-github/recordings/
