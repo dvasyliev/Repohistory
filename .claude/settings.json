@@ -1,6 +1,6 @@
 {
   "enabledPlugins": {
-    "frontend-harness@frontend-harness": true,
+    "codebase-harness@dvasyliev": true,
     "cloudflare@cloudflare": true,
     "superpowers@claude-plugins-official": true,
     "context7@claude-plugins-official": true
